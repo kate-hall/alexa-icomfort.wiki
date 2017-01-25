@@ -8,4 +8,4 @@
 
 ## Next
 
-Head over to [the Alexa Smart Home Skill setup in the Developer Portal](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Smart-Home-Skill-(Part-1)) steps.
+Step 2: [the Alexa Smart Home Skill setup in the Developer Portal](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Smart-Home-Skill-(Part-1)).
