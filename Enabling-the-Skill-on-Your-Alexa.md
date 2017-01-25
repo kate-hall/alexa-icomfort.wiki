@@ -21,4 +21,4 @@ Alexa, decrease [thermostat name] by [2] degrees
 Alexa, increase [thermostat name] by [4] degrees
 ```
 
-Tada!! You're done!
+🎉 You're done!
