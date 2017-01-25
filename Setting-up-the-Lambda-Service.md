@@ -19,7 +19,7 @@ I'm copying these steps from the [Amazon Developer instructions](https://develop
   4. **Function package**: Upload [the zip archive file you created in this step](https://github.com/kate-hall/alexa-icomfort/wiki/Code-Preparation).
   5. **Handler**: `index.handler`
   6. **Role**: `Choose an existing role`
-  7. **Existing Role**: `lambda_basic_execution`
+  7. **Existing Role**: `lambda_basic_execution` (note: I've been making skills for a bit so this may not exist on your first run-through. Create this yourself if it's not there!)
   8. Leave everything else as-is, scroll to bottom and click **Next**.
 6. On the Review screen, click **Create function**.
 
