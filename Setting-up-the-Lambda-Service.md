@@ -16,7 +16,7 @@ I'm copying these steps from the [Amazon Developer instructions](https://develop
   1. **Name**: `iComfortLennoxAdapter` (can be whatever you like)
   2. **Runtime**: `Node.js 4.3`
   3. **Code entry type**: `Upload a .ZIP file`
-  4. **Function package**: Upload the zip archive file you created in this step.
+  4. **Function package**: Upload [the zip archive file you created in this step](https://github.com/kate-hall/alexa-icomfort/wiki/Code-Preparation).
   5. **Handler**: `index.handler`
   6. **Role**: `Choose an existing role`
   7. **Existing Role**: `lambda_basic_execution`
