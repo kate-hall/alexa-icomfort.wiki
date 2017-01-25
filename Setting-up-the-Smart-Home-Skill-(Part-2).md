@@ -29,4 +29,4 @@ Here are two very hastily resized icons for use in the Images section. They defi
 
 ## Next
 
-Head over to the Alexa App setup steps.
+Head over to the [Alexa App setup steps](https://github.com/kate-hall/alexa-icomfort/wiki/Enabling-the-Skill-on-Your-Alexa).
