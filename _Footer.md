@@ -1,1 +1,1 @@
-[Table of Contents](https://github.com/kate-hall/alexa-icomfort/wiki)
+[Alexa iComfort Wiki: Table of Contents](https://github.com/kate-hall/alexa-icomfort/wiki)
