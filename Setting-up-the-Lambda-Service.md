@@ -20,7 +20,7 @@ I'm copying these steps from the [Amazon Developer instructions](https://develop
   5. **Handler**: `index.handler`
   6. **Role**: `Choose an existing role`
   7. **Existing Role**: `lambda_basic_execution`
-  8. Leave everything else as-is, scroll to bottom and click **Next*.
+  8. Leave everything else as-is, scroll to bottom and click **Next**.
 6. On the Review screen, click **Create function**.
 
 In the upper-right corner of the resulting screen, there will be a long **ARN** that looks something like `arn:aws:lambda:us-east-1:[numbers]:function:[yourFunctionName]`. 
