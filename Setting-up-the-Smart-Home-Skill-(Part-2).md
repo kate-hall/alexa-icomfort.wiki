@@ -16,14 +16,14 @@ Go back to https://developer.amazon.com. You'll find your partially-created Skil
     6: **Privacy Policy**: `https://ve0kyj5tp5.execute-api.us-east-1.amazonaws.com/test/PrivacyPolicy` (any value is fine)
     7: _No need to worry about security when enabling this Skill in your ALexa app, since it does not ask for any sensitive information, nor should you enter any. It also does not collect any information from your computer._
 
-### Optional Stuff
+## Optional Stuff
 
 For aesthetic reasons, you might have fun filling in some of the stuff on the **Publishing Information** tab. Make up your own short and long descriptions. If you're tired of all of this setup, skip right to the next step!
 
-Here are two very hastily resized icons for use in the Images section. They definitely could stand to be redone, but if you're lazy, this'll do:
+Here are two very hastily resized icons for use in the Images section. They definitely could stand to be redone, but if you're lazy, this'll do (right-click and save before uploading):
 
-* Small Image: ![lennox108x108](https://cloud.githubusercontent.com/assets/8494775/22278333/7c464038-e277-11e6-8bfa-d4871727111f.jpg)
-* Large Image: ![lennox512x512](https://cloud.githubusercontent.com/assets/8494775/22278341/8a3ce714-e277-11e6-80fa-1e2a2cd54737.jpg)
+* Small Image: <img src="https://cloud.githubusercontent.com/assets/8494775/22278333/7c464038-e277-11e6-8bfa-d4871727111f.jpg" width="48">
+* Large Image: <img src="https://cloud.githubusercontent.com/assets/8494775/22278341/8a3ce714-e277-11e6-80fa-1e2a2cd54737.jpg" width="48">
 
 ## Next
 
