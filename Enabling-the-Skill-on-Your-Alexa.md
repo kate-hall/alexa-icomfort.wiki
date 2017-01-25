@@ -9,7 +9,7 @@ Open up your Alexa companion app, or visit http://alexa.amazon.com/.
 5. Close the interstitial that appears to let you know that Alexa has been successfully linked.
 6. Select **Discover Devices** on the next screen.
 
-Alexa should now show a Device with the name you've given your thermostat in the iComfort settings found here: https://www.myicomfort.com/
+The Alexa app **Smart Home** tab should now show a device with the name you've given your thermostat in the iComfort settings found here: https://www.myicomfort.com/
 
 To change your temperature, you can say things like:
 
