@@ -17,3 +17,17 @@ Please take the time to **report any bugs** you encounter on the [Issues](https:
 4. [Finishing up the Smart Home Skill in your Amazon Developer account (Part 2)](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Smart-Home-Skill-(Part-2))
 
 5. [Enabling the Skill on your Alexa](https://github.com/kate-hall/alexa-icomfort/wiki/Enabling-the-Skill-on-Your-Alexa)
+
+## What Yer Doin':
+
+Are you the type who likes to know what all of the above does in plainer terms?
+
+1. Preparing the code - This is a NodeJS (JavaScript) program that takes your myicomfort.com login and pings the Lennox service for existing temperatures. If you've asked Alexa to make a change, it grabs your current temperature and calculates what the new temperature should be before sending that back to Lennox as Heat-To and Cool-To settings.
+
+2. Setting up the Smart Home Skill in your Amazon Developer account (Part 1) - This is where we begin configuring how Alexa "knows" about the NodeJS code in Step 1 (the code will be stored as a Lambda function). The Skill and the Lambda need to know about each other, which is where the Application ID comes in.
+
+3. Setting up the Lambda service in AWS - Over in Amazon Web Services, we set up a Lambda function that uses the code we zipped in step 1 to tie to the Application ID from Step 2. A Lambda is basically a way to execute a program in response to certain events (like a request coming from an Echo). Your Alexa generates a request when you speak to it, which the Skill then sends to the Lambda. The Lambda makes sure it's coming from the correct Application ID before it takes that request, interprets it, runs the program that changes your temperature over on myicomfort.com, then sends a bit of info with the new temperature settings back to your Alexa as confirmation.
+
+4. Finishing up the Smart Home Skill in your Amazon Developer account (Part 2) - Now your Skill needs to know what Lambda to send info to (the ARN). We also fake authorization in this step...normally, authorization would be used to associate an Alexa with an account on myicomfort.com, but since the protocols are incompatible, we fake the authorization and just use the hard-coded login info from Step 1. We can also set up the description and icon stuff in this step!
+
+5. Enabling the Skill on your Alexa - This is your run-of-the-mill skill enabling in the Alexa app, except since your Skill isn't "live" in the Skill store, you have to load it from your personal in-progress development area. Works the same, though!
