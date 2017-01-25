@@ -1,6 +1,6 @@
 ## Finish up the Smart Home Skill setup in the Developer Portal
 
-Go back to https://developer.amazon.com. You'll find your partially-created Skill under the **Alexa** tab, then click on **Alexa Skills Kit > Get Started" and select the **edit** link for `Lennox iComfort`.
+Go back to https://developer.amazon.com. You'll find your partially-created Skill under the **Alexa** tab, then click on **Alexa Skills Kit > Get Started** and select the **edit** link for `Lennox iComfort`.
 
 ## Finishing Setup
 
