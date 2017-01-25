@@ -22,7 +22,7 @@ Please take the time to **report any bugs** you encounter on the [Issues](https:
 
 Are you the type who likes to know what all of the above does in plainer terms?
 
-1. Preparing the code - This is a NodeJS (JavaScript) program that takes your myicomfort.com login and pings the Lennox service for existing temperatures. If you've asked Alexa to make a change, it grabs your current temperature and calculates what the new temperature should be before sending that back to Lennox as Heat-To and Cool-To settings.
+1. Preparing the code - This is a NodeJS (JavaScript) program that takes your http://www.myicomfort.com login and grabs your current temperature and calculates what the new temperature should be (based on whatever you asked Alexa to do) before sending that back to Lennox as Heat-To and Cool-To settings.
 
 2. Setting up the Smart Home Skill in your Amazon Developer account (Part 1) - This is where we begin configuring how Alexa "knows" about the NodeJS code in Step 1 (the code will be stored as a Lambda function). The Skill and the Lambda need to know about each other, which is where the Application ID comes in.
 
