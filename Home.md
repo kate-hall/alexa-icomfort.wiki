@@ -4,6 +4,12 @@ Please take the time to **report any bugs** you encounter on the [Issues](https:
 
 ## Steps:
 
-Setting up the Lambda service on AWS
+1. [Preparing the Code](https://github.com/kate-hall/alexa-icomfort/wiki/Code-Preparation)
 
-Setting up the Smart Home Skill in your Amazon Developer account
+2. [Setting up the Smart Home Skill in your Amazon Developer account (Part 1)](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Smart-Home-Skill-(Part-1))
+
+3. [Setting up the Lambda service in AWS](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Lambda-Service)
+
+4. [Finishing up the Smart Home Skill in your Amazon Developer account (Part 2)](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Smart-Home-Skill-(Part-2))
+
+5. 
