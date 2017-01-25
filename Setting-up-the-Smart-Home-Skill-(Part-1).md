@@ -13,5 +13,3 @@ Register your Amazon login (the one tied to your Alexa device) as a Developer wi
 ## Next
 
 Head over to [the Lambda portion of the setup](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Lambda-Service) steps. 
-
-You will need to add more information to this Skill later, after those steps.
