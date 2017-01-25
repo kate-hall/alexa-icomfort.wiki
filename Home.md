@@ -2,6 +2,10 @@
 
 Please take the time to **report any bugs** you encounter on the [Issues](https://github.com/kate-hall/alexa-icomfort/issues) section of this repository. If possible, include your Lennox device(s) information and the invocation phrase (i.e., what you said to Alexa when the problem occurred), plus any other relevant details in your report.
 
+### Notes:
+* This skill assumes your thermostat uses Fahrenheit measurements. If your thermostat uses Celcius, contact me for instructions on modifying the code. A future version of this code will check for this automatically and work in both capacities!
+* Asking Alexa to change your temperature will reset your Heat To and Cool To settings with a window of 3 degrees between the two settings. Your normal schedule and settings will resume after a few hours.
+
 ## Steps:
 
 1. [Preparing the Code](https://github.com/kate-hall/alexa-icomfort/wiki/Code-Preparation)
