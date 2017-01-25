@@ -23,7 +23,7 @@ I'm copying these steps from the [Amazon Developer instructions](https://develop
   8. Leave everything else as-is, scroll to bottom and click **Next*.
 6. On the Review screen, click **Create function**.
 
-In the upper-right corner of the resulting screen, there will be a long *ARN* that looks something like `arn:aws:lambda:us-east-1:[numbers]:function:[yourFunctionName]`. 
+In the upper-right corner of the resulting screen, there will be a long **ARN** that looks something like `arn:aws:lambda:us-east-1:[numbers]:function:[yourFunctionName]`. 
 
 ## Next
 Copy the ARN to the clipboard and go back to your Developer Skill to [follow these next steps (part 2)](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Smart-Home-Skill-(Part-2)).
