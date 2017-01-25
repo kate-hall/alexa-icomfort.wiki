@@ -12,7 +12,7 @@ For this step, you'll need an AWS ([Amazon Web Services](https://aws.amazon.com/
 
 ## AWS Setup
 
-I'm copying these steps from the [Amazon Developer instructions found here](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/steps-to-create-a-smart-home-skill#create-a-lambda-function). If you get stuck, I suggest you check them to see if I fudged something up.
+I'm copying these steps from the [Amazon Developer instructions](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/steps-to-create-a-smart-home-skill#create-a-lambda-function). If you get stuck, I suggest you check them to see if I fudged something up.
 
 1. Log into your [AWS](https://aws.amazon.com) account.
 2. [Create a new Lambda function](https://console.aws.amazon.com/lambda/home?region=us-east-1#/create) in the `us-east-1` region. Not in the US? See the above developer instructions!
