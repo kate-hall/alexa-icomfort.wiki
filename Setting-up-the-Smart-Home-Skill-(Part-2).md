@@ -13,8 +13,8 @@ Go back to https://developer.amazon.com. You'll find your partially-created Skil
     3. **Scope**: `alexa` (any value is fine, since it's ignored)
     4. **Access Token URI**: `https://ve0kyj5tp5.execute-api.us-east-1.amazonaws.com/test/OAuthAccessToken`
     5. **Client Secret**: `alexa` (any value is fine, since it's ignored)
-    6: **Privacy Policy**: `https://ve0kyj5tp5.execute-api.us-east-1.amazonaws.com/test/PrivacyPolicy` (any value is fine)
-    7: _No need to worry about security when enabling this Skill in your ALexa app, since it does not ask for any sensitive information, nor should you enter any. It also does not collect any information from your computer._
+    6. **Privacy Policy**: `https://ve0kyj5tp5.execute-api.us-east-1.amazonaws.com/test/PrivacyPolicy` (any value is fine)
+    7. _No need to worry about security when enabling this Skill in your ALexa app, since it does not ask for any sensitive information, nor should you enter any. It also does not collect any information from your computer._
 
 ## Optional Stuff
 
