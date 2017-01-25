@@ -1,6 +1,6 @@
 ## Create a Developer Account
 
-Register your Amazon login (the one tied to your Alexa device) as a Developer with Amazon at https://developer.amazon.com/. If your account isn't tied to the Alexa device, that account will need to register as a Developer as well and give your account permissions here: https://developer.amazon.com/userpermissions/detail.html.
+Register your Amazon login (the one tied to your Alexa device) as a Developer with Amazon at https://developer.amazon.com/. If your account isn't tied to the Alexa device, the account that _is_ will need to register as a Developer, too, and give your account permissions here: https://developer.amazon.com/userpermissions/detail.html.
 
 ## Setting up the Skill
 
