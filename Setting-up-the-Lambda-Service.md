@@ -7,7 +7,7 @@ For this step, you'll need an AWS ([Amazon Web Services](https://aws.amazon.com/
 I'm copying these steps from the [Amazon Developer instructions](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/steps-to-create-a-smart-home-skill#create-a-lambda-function). If you get stuck, I suggest you check them to see if I fudged something up. I'm only noting settings that need modifications from the defaults. If you don't see it here, don't change it.
 
 1. Log into your [AWS](https://aws.amazon.com) account.
-2. [Create a new Lambda function](https://console.aws.amazon.com/lambda/home?region=us-east-1#/create) in the `us-east-1` region. Not in the US? See the above developer instructions!
+2. [Create a new Lambda function](https://console.aws.amazon.com/lambda/home?region=us-east-1#/create) in the `us-east-1` region. Not in North America? See the above developer instructions!
 3. Paste `alexa-smart-home-skill-adapter` into the Search box. Select the blueprint with this name.
 4. **Configure Triggers** screen settings:
   1. Paste the **Application ID** from your Developer Portal Alexa Smart Home Skill. This should look something like `amzn1.ask.skill.[bunch-o-letters-and-numbers]`. ([See these instructions](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Smart-Home-Skill-(Part-1))).
