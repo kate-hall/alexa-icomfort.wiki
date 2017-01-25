@@ -2,7 +2,7 @@
 
 Open up your Alexa companion app, or visit http://alexa.amazon.com/.
 
-1. Click the **Skills** tab (or, if in the app, click the hamburger menu icon <img src="https://css-tricks.com/wp-content/uploads/2012/10/threelines.png" width="18"> and select **Skills**).
+1. Click the **Skills** tab (or, if in the app, click the hamburger menu icon (<img src="https://css-tricks.com/wp-content/uploads/2012/10/threelines.png" width="24">) and select **Skills**).
 2. In the upper right corner, click **Your Skills**.
 3. Select your `Lennox iComfort` skill.
 4. Click `Enable` to add the Skill to your Alexa. Remember, no information is collected, nor any account actually linked!
