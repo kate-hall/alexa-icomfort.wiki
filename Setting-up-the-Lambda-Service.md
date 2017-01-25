@@ -10,7 +10,7 @@ I'm copying these steps from the [Amazon Developer instructions](https://develop
 2. [Create a new Lambda function](https://console.aws.amazon.com/lambda/home?region=us-east-1#/create) in the `us-east-1` region. Not in North America? See the above developer instructions!
 3. Paste `alexa-smart-home-skill-adapter` into the Search box. Select the blueprint with this name.
 4. **Configure Triggers** screen settings:
-  1. Paste the **Application ID** from your Developer Portal Alexa Smart Home Skill. This should look something like `amzn1.ask.skill.[bunch-o-letters-and-numbers]`. ([See these instructions](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Smart-Home-Skill-(Part-1))).
+  1. Paste the **Application ID** from your Developer Portal Alexa Smart Home Skill. This should look something like `amzn1.ask.skill.[bunch-o-letters-and-numbers]`. ([See here for where to get the App ID](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Smart-Home-Skill-(Part-1))).
   2. Check the box for **Enable trigger**.
 5. **Configure Function** screen settings:
   1. **Name**: `iComfortLennoxAdapter` (can be whatever you like)
