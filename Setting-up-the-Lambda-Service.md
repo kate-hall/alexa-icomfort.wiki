@@ -7,7 +7,7 @@ For this step, you'll need an AWS ([Amazon Web Services](https://aws.amazon.com/
 1. [Download a Zip](https://github.com/kate-hall/alexa-icomfort/archive/master.zip) of this code repository to your computer.
 2. Unzip the folder, and open the file `iComfort.js` inside the `src` folder with a text editor.
 3. Edit the [first line](https://github.com/kate-hall/alexa-icomfort/blob/master/src/iComfort.js#L1), putting your username and password inside the quotes:
-  1. For example, `global.auth = {username: "kate-hall", password: "myP@ssw0rd"};`
+  * For example, `global.auth = {username: "kate-hall", password: "myP@ssw0rd"};`
 4. Save your changes.
 5. Zip the contents of the `src` folder. Do NOT include the `src` folder itself! Just create a zip archive of the contents (two files and two folders full of lots more stuff) as one package.
 
