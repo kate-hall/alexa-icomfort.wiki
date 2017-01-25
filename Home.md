@@ -12,4 +12,4 @@ Please take the time to **report any bugs** you encounter on the [Issues](https:
 
 4. [Finishing up the Smart Home Skill in your Amazon Developer account (Part 2)](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Smart-Home-Skill-(Part-2))
 
-5. 
+5. [Enabling the Skill on your Alexa](https://github.com/kate-hall/alexa-icomfort/wiki/Enabling-the-Skill-on-Your-Alexa)
