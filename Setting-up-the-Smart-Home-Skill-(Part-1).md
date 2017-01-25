@@ -12,4 +12,4 @@ Register your Amazon login (the one tied to your Alexa device) as a Developer wi
 
 ## Next
 
-Step 3: Copy the Application Id to your clipboard and head over to [the Lambda function setup on AWS](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Lambda-Service). 
+**Step 3:** Copy the Application Id to your clipboard and head over to [the Lambda function setup on AWS](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Lambda-Service). 
