@@ -1,5 +1,3 @@
-### Upgrading your Skill
-
 If you've already set up this Skill in our own Amazon Developer / AWS accounts, you can upgrade to the latest version by following these steps.
 
 New versions will be tracked on the [Releases](https://github.com/kate-hall/alexa-icomfort/releases) page. You can download the Zip directly from there (and see if a new version was released lately!), or you can download it from the main repository page, both will have the latest.
