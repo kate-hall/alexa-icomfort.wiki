@@ -4,7 +4,7 @@ Please take the time to **report any bugs** you encounter on the [Issues](https:
 
 ### Notes:
 * This skill assumes your thermostat uses Fahrenheit measurements. If your thermostat uses Celcius, contact me for instructions on modifying the code. A future version of this code will check for this automatically and work in both capacities!
-* Asking Alexa to change your temperature will adjust your Heat To and Cool To settings (always 3 degrees apart from each other). Your normal schedule and settings will resume after a few hours.
+* Asking Alexa to change your temperature will adjust one or both of your Heat To and Cool To settings. Your normal schedule and settings will resume after a few hours.
 
 ## Initial Setup Steps:
 
