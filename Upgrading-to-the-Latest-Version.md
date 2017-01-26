@@ -1,8 +1,6 @@
+### Upgrading your Skill
+
 If you've already set up this Skill in our own Amazon Developer / AWS accounts, you can upgrade to the latest version by following these steps.
-
-If you haven't set up this Smart Home Skill yet, start by visiting [the main page of this wiki](https://github.com/kate-hall/alexa-icomfort/wiki).
-
-## Upgrading your Skill
 
 New versions will be tracked on the [Releases](https://github.com/kate-hall/alexa-icomfort/releases) page. You can download the Zip directly from there (and see if a new version was released lately!), or you can download it from the main repository page, both will have the latest.
 
