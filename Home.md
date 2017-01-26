@@ -20,4 +20,4 @@ Please take the time to **report any bugs** you encounter on the [Issues](https:
 
 ## Upgrading an Existing Skill:
 
-[Updating your Lennox iComfort Smart Home Skill to the latest release](https://github.com/kate-hall/alexa-icomfort/wiki/Upgrading-to-the-Latest-Version)
+1. [Updating your Lennox iComfort Smart Home Skill to the latest release](https://github.com/kate-hall/alexa-icomfort/wiki/Upgrading-to-the-Latest-Version)
