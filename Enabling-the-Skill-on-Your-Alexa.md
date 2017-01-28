@@ -17,8 +17,8 @@ To change your temperature, you can say things like:
 Alexa, turn [thermostat name] up.
 Alexa, turn [thermostat name] down.
 Alexa, set [thermostat name] to [76] degrees
-Alexa, decrease [thermostat name] by [2] degrees
-Alexa, increase [thermostat name] by [4] degrees
+Alexa, decrease [thermostat name] temperature by [2] degrees
+Alexa, increase [thermostat name] temperature by [4] degrees
 ```
 
 -----
