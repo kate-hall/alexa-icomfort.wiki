@@ -4,7 +4,7 @@
 2. Unzip the folder and use a text editor to open the file `index.js` inside the `src` folder.
 3. Edit the [first line](https://github.com/kate-hall/alexa-icomfort/blob/master/src/index.js#L1), putting your username and password for http://www.myicomfort.com inside the quotes. Example:
   * `global.auth = {username: "kate-hall", password: "myP@ssw0rd"};`
-4. Save your changes and zip the contents of the `src` folder. Do NOT include the `src` folder itself, *just the contents*!
+4. Save your changes and zip the contents of the `src` folder. Do NOT include the `src` folder itself, **just the contents!**
 
 ## Next
 
