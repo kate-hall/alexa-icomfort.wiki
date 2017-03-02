@@ -28,7 +28,7 @@ For major releases with new functionality, you will need to remove and re-add yo
 1. Open your Alexa companion app, or visit http://alexa.amazon.com/.
 2. Click the **Smart Home** tab (or, if in the app, click the hamburger menu icon (<img src="https://css-tricks.com/wp-content/uploads/2012/10/threelines.png" width="24">) and select **Smart Home**).
 3. Scroll down to **Your Devices** and click the "Forget" link next to your thermostat.
-4. Scroll up to **Your Smart Home Skills** and select **Disable** next to your `Lennox iComfort` skill.
+4. Scroll up to **Your Smart Home Skills** and select "Disable" next to your `Lennox iComfort` skill.
 5. Follow the instructions on [Enabling the Skill on Your Alexa](https://github.com/kate-hall/alexa-icomfort/wiki/Enabling-the-Skill-on-Your-Alexa) to re-enable your custom skill and re-discover your thermostat, new functionality included!
 
 ## Enjoy!
