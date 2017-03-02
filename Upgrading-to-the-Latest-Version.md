@@ -23,7 +23,7 @@ New versions will be tracked on the [Releases](https://github.com/kate-hall/alex
 
 ## Reset your Alexa App Skill
 
-For major releases with new functionality, you will need to reset your Alexa App settings.
+For major releases with new functionality, you will need to remove and re-add your Alexa skill.
 
 1. Open your Alexa companion app, or visit http://alexa.amazon.com/.
 2. Click the **Smart Home** tab (or, if in the app, click the hamburger menu icon (<img src="https://css-tricks.com/wp-content/uploads/2012/10/threelines.png" width="24">) and select **Smart Home**).
