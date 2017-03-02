@@ -11,6 +11,15 @@ Open up your Alexa companion app, or visit http://alexa.amazon.com/.
 
 The Alexa app **Smart Home** tab should now show a device with the name you've given your thermostat in the iComfort settings found here: https://www.myicomfort.com/
 
+
+To check the status of your thermostat, you can say things like:
+
+```
+Alexa, what is the temperature of my [thermostat name]?
+Alexa, what is [thermostat name] set to?
+Alexa, set [thermostat name] to [76] degrees
+```
+
 To change your temperature, you can say things like:
 
 ```
