@@ -21,6 +21,16 @@ New versions will be tracked on the [Releases](https://github.com/kate-hall/alex
   2. Upload the Zip you created earlier as the **Function package**.
   3. Click **Save**.
 
+## Reset your Alexa App Skill
+
+For major releases with new functionality, you will need to reset your Alexa App settings.
+
+1. Open your Alexa companion app, or visit http://alexa.amazon.com/.
+2. Click the **Smart Home** tab (or, if in the app, click the hamburger menu icon () and select **Smart Home**).
+3. Scroll down to **Your Devices** and click the "Forget" link next to your thermostat.
+4. Scroll up to **Your Smart Home Skills** and select **Disable** next to your `Lennox iComfort` skill.
+5. Follow the instructions on https://github.com/kate-hall/alexa-icomfort/wiki/Enabling-the-Skill-on-Your-Alexa to re-enable your custom skill and re-discover your thermostat, new functionality included!
+
 ## Enjoy!
 
 That's it! Your Skill is now up-to-date.
