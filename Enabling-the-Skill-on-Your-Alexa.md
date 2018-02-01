@@ -4,8 +4,8 @@ Open up your Alexa companion app, or visit http://alexa.amazon.com/.
 
 1. Click the **Skills** tab (or, if in the app, click the hamburger menu icon (<img src="https://css-tricks.com/wp-content/uploads/2012/10/threelines.png" width="24">) and select **Skills**).
 2. In the upper right corner, click **Your Skills**.
-3. Select your `Lennox iComfort` skill.
-4. Click `Enable` to add the Skill to your Alexa. Remember, no information is collected, nor any account actually linked!
+3. Select your `Lennox iComfort` skill (under **Dev Skills**, if you don't immediately spot it).
+4. Click `Enable` to add the Skill to your Alexa. This will trigger a pop-up. Remember, no information is collected, nor any account actually linked!
 5. Close the interstitial that appears to let you know that Alexa has been successfully linked.
 6. Select **Discover Devices** on the next screen.
 
