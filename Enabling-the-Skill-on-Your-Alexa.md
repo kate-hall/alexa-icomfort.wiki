@@ -7,7 +7,7 @@ Open up your Alexa companion app, or visit http://alexa.amazon.com/.
 3. Select your `Lennox iComfort` skill (under **Dev Skills**, if you don't immediately spot it).
 4. Click `Enable` to add the Skill to your Alexa. This will trigger a pop-up. Remember, no information is collected, nor any account actually linked!
 5. Close the interstitial that appears to let you know that Alexa has been successfully linked.
-6. Select **Discover Devices** on the next screen.
+6. Select **Discover Devices**.
 
 The Alexa app **Smart Home** tab should now show a device with the name you've given your thermostat in the iComfort settings found here: https://www.myicomfort.com/
 
