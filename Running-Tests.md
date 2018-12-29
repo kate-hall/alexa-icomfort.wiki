@@ -1,6 +1,6 @@
 ## Data available:
 
-By running `yarn getData`, you can retrieve your appliance ID for running further data retrievals/running the icomfort-js mocha tests. All but the first are commented out by default.
+By running `yarn getData`, you can retrieve your appliance ID for running further data retrievals/running the [icomfort-js mocha tests](https://github.com/deHugo/icomfort-js#testing). All but the first are commented out by default.
 
 1. **getSystemsInfo** - Retrieves appliance ID for later lookups and system name for Alexa device naming.
 
