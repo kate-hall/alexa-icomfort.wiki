@@ -4,19 +4,21 @@ Go back to https://developer.amazon.com. You'll find your partially-created Skil
 
 ## Finishing Setup
 
-1. Click the **Configuration** tab:
-   1. In the **Default** field below **Endpoint**, paste your **ARN** from the last step of [the Lambda setup instructions](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Lambda-Service).
-   2. **Provide geographical region endpoints?**: Yes.
-      1. Check **North America**, and paste your **ARN** (see step 1 above) into the **North America** field as well.
-   3. For the next portion, we'll be "faking" oAuth authorization since it's not necessary for this personal use skill (your login is hardcoded, but Amazon's not expecting that, so they require authorization...this is a quick way around that requirement). [I'm using the method posted here](https://forums.developer.amazon.com/questions/10053/solving-the-oauth-issue-for-testing.html).
-      1. **Authorization URL**: `https://ve0kyj5tp5.execute-api.us-east-1.amazonaws.com/test/HomeSkillAuthorization`
-      2. **Client Id**: `alexa-skill`
-      3. **Scope**: `alexa` (any value is fine, since it's ignored)
-      4. **Access Token URI**: `https://ve0kyj5tp5.execute-api.us-east-1.amazonaws.com/test/OAuthAccessToken`
-      5. **Client Secret**: `alexa` (any value is fine, since it's ignored)
-      6. Leave the box for **Send Alexa Events** unchecked.
-      7. **Privacy Policy**: `https://ve0kyj5tp5.execute-api.us-east-1.amazonaws.com/test/PrivacyPolicy` (any value is fine)
-2. Click **Save**.
+1. Under the **Smart Home > Smart Home service endpoint" section:
+   1. **Default endpoint**: paste your **ARN** from the last step of [the Lambda setup instructions](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Lambda-Service).
+   2. **Pick a geographical region**: Check **North America**, and paste your **ARN** (see step 1 above) into the **North America** field as well.
+   3. Scroll to the top and click "Save" in the upper right corner.
+   4. Click "Set up account linking."
+
+2. Under **Account Linking**:
+   1. For the next portion, we'll be "faking" oAuth authorization since it's not necessary for this personal use skill (your login is hardcoded, but Amazon's not expecting that, so they require authorization...this is a quick way around that requirement). [I'm using the method posted here](https://forums.developer.amazon.com/questions/10053/solving-the-oauth-issue-for-testing.html).
+      1. **Authorization URI**: `https://ve0kyj5tp5.execute-api.us-east-1.amazonaws.com/test/HomeSkillAuthorization`
+      2. **Access Token URI**: `https://ve0kyj5tp5.execute-api.us-east-1.amazonaws.com/test/OAuthAccessToken`
+      3. **Client ID**: `alexa-skill`
+      4. **Client Secret**: `alexa` (any value is fine, since it's ignored)
+      5. **Client Authentication Scheme**: `HTTP Basic (recommended)`
+      6. **Scope**: `alexa` (any value is fine, since it's ignored)
+      7. Leave the other values blank. Scroll to the top, click "Save."
 
 _No need to worry about security when enabling this Skill in your Alexa app; it does not ask for any sensitive information, nor should you enter any. It also does not collect any information from your computer._
 
