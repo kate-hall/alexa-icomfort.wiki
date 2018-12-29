@@ -4,13 +4,11 @@ Register your Amazon login (the one tied to your Alexa device) as a Developer wi
 
 ## Setting up the Skill
 
-1. From the Developer Console, select **Alexa**, then **Alexa Skills Kit > Get Started**, then **Add a New Skill** (or simply [click here](https://developer.amazon.com/edw/home.html#/skill/create/)).
-2. **Skill Information** tab selections:
-   1. **Skill Type**: `Smart Home Skill API`
-   2. **Name**: `Lennox iComfort` (your choice, this will show in the Alexa app)
-   3. **Payload Version**: `v3 (preferred)`
-   4. Press Save and **note the Application ID**. _You will need this in the Lambda setup steps._
-
-## Next
-
-**Step 3:** Copy the Application Id to your clipboard and head over to [the Lambda function setup on AWS](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Lambda-Service). 
+1. From the Developer Console, select **Alexa**, then **Alexa Skills Kit > Create Skill** (or simply [click here](https://developer.amazon.com/alexa/console/ask/create-new-skill)).
+2. Fill in with the following:
+   1. **Skill name**: `Lennox iComfort` (your choice, this will show in the Alexa app)
+   2. **Skill model**: Select the `Smart Home` card.
+   3. Click "Create Skill" in the upper right corner.
+3. **Smart Home** tab:
+   1. **Payload version**: `v3 (preferred)`
+   2. Copy the **Your Skill ID** to clipboard and head over to [the Lambda function setup on AWS](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Lambda-Service). 
