@@ -24,13 +24,16 @@ _No need to worry about security when enabling this Skill in your Alexa app; it 
 
 ## Optional Stuff
 
-For aesthetic reasons, you might have fun filling in some of the stuff on the **Publishing Information** tab. Make up your own short and long descriptions. If you're tired of all of this setup, skip right to the next step!
+For aesthetic reasons, you might have fun filling in some of the stuff on the **Distribution** tab. Make up your own short and long descriptions. If you're tired of all of this setup, skip right to the next step!
 
 Here are two very hastily resized icons for use in the Images section. They definitely could stand to be redone, but if you're lazy, this'll do (right-click and save before uploading):
 
 * Small Image:  
+
 <img src="https://cloud.githubusercontent.com/assets/8494775/22278333/7c464038-e277-11e6-8bfa-d4871727111f.jpg" width="48">
+
 * Large Image:  
+
 <img src="https://cloud.githubusercontent.com/assets/8494775/22278341/8a3ce714-e277-11e6-80fa-1e2a2cd54737.jpg" width="62">
 
 ## Next
