@@ -14,4 +14,4 @@ In Terminal:
 
 1. `export ICOMFORT_USERNAME='your icomfort username'`
 2. `export ICOMFORT_PASSWORD='your icomfort password'`
-3. `yarn test` (alternately, `npm test`)
+3. `yarn test` (alternately, `npm run test`)
