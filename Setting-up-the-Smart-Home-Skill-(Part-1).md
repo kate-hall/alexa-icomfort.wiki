@@ -11,4 +11,5 @@ Register your Amazon login (the one tied to your Alexa device) as a Developer wi
    3. Click "Create Skill" in the upper right corner.
 3. **Smart Home** tab:
    1. **Payload version**: `v3 (preferred)`
-   2. Copy the **Your Skill ID** to clipboard and head over to [the Lambda function setup on AWS](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Lambda-Service). 
+   2. Copy the **Your Skill ID** to clipboard. 
+   3. Leave this tab open, you'll need to come back to it. Head over to [the Lambda function setup on AWS](https://github.com/kate-hall/alexa-icomfort/wiki/Setting-up-the-Lambda-Service).
