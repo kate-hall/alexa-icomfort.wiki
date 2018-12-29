@@ -1,4 +1,6 @@
-## Tests available:
+## Data available:
+
+By running `yarn getData`, you can retrieve your appliance ID for running further data retrievals/running the icomfort-js mocha tests. All but the first are commented out by default.
 
 1. **getSystemsInfo** - Retrieves appliance ID for later lookups and system name for Alexa device naming.
 
@@ -12,6 +14,8 @@
 
 In Terminal:
 
-1. `export ICOMFORT_USERNAME='your icomfort username'`
-2. `export ICOMFORT_PASSWORD='your icomfort password'`
-3. `yarn test` (alternately, `npm run test`)
+1. `yarn getData` (copy Gateway_SN from response)
+2. `export ICOMFORT_USERNAME='your icomfort username'`
+3. `export ICOMFORT_PASSWORD='your icomfort password'`
+4. `export ICOMFORT_GATEWAY_SERIAL='your gateway serial'` (from Step 1)
+5. `yarn test` (alternately, `npm run test`)
